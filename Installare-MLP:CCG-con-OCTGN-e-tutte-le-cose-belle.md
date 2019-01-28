@@ -49,7 +49,7 @@ Una volta in "Play or Spectate", puoi
 
 1. Creare una nuova partita cliccando su **Start**
 2. Cliccare la freccia in **Show uninstalled games** per nascondere tutti i giochi tranne MLP:CCG
-3. Cliccare **Play** per passare in modalità **Spectate** e poter fare da spettatore a partita già in corso
+3. Cliccare la freccia in **Play** per passare in modalità **Spectate** e poter fare da spettatore a partita già in corso
 4. Cliccare su una stanza per entrare in quella partita come giocatore (in modalità **Play**) o spettatore (in modalità **Spectate**)
 
 ## Giocare a MLP:CCG
